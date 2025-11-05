@@ -1,0 +1,132 @@
+﻿  server.cpp
+D:\network_labs\lab1\server.cpp(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+D:\network_labs\lab1\chat_protocol.h(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+  (编译源文件“server.cpp”)
+  
+D:\network_labs\lab1\server.cpp(445,74): warning C4267: “参数”: 从“size_t”转换到“int”，可能丢失数据
+  chat_protocol.cpp
+D:\network_labs\lab1\chat_protocol.cpp(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+D:\network_labs\lab1\chat_protocol.h(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+  (编译源文件“chat_protocol.cpp”)
+  
+  正在生成代码...
+  正在搜索库
+      正在搜索 C:\Program Files (x86)\Windows Kits\10\lib\10.0.26100.0\um\x64\ws2_32.lib:
+      正在搜索 D:\VS\vs2022\VC\Tools\MSVC\14.44.35207\lib\x64\msvcprtd.lib:
+      正在搜索 C:\Program Files (x86)\Windows Kits\10\lib\10.0.26100.0\um\x64\kernel32.lib:
+      正在搜索 C:\Program Files (x86)\Windows Kits\10\lib\10.0.26100.0\um\x64\user32.lib:
+      正在搜索 C:\Program Files (x86)\Windows Kits\10\lib\10.0.26100.0\um\x64\gdi32.lib:
+      正在搜索 C:\Program Files (x86)\Windows Kits\10\lib\10.0.26100.0\um\x64\winspool.lib:
+      正在搜索 C:\Program Files (x86)\Windows Kits\10\lib\10.0.26100.0\um\x64\comdlg32.lib:
+      正在搜索 C:\Program Files (x86)\Windows Kits\10\lib\10.0.26100.0\um\x64\advapi32.lib:
+      正在搜索 C:\Program Files (x86)\Windows Kits\10\lib\10.0.26100.0\um\x64\shell32.lib:
+      正在搜索 C:\Program Files (x86)\Windows Kits\10\lib\10.0.26100.0\um\x64\ole32.lib:
+      正在搜索 C:\Program Files (x86)\Windows Kits\10\lib\10.0.26100.0\um\x64\oleaut32.lib:
+      正在搜索 C:\Program Files (x86)\Windows Kits\10\lib\10.0.26100.0\um\x64\uuid.lib:
+      正在搜索 C:\Program Files (x86)\Windows Kits\10\lib\10.0.26100.0\um\x64\odbc32.lib:
+      正在搜索 C:\Program Files (x86)\Windows Kits\10\lib\10.0.26100.0\um\x64\odbccp32.lib:
+      正在搜索 D:\VS\vs2022\VC\Tools\MSVC\14.44.35207\lib\x64\MSVCRTD.lib:
+      正在搜索 D:\VS\vs2022\VC\Tools\MSVC\14.44.35207\lib\x64\OLDNAMES.lib:
+      正在搜索 D:\VS\vs2022\VC\Tools\MSVC\14.44.35207\lib\x64\vcruntimed.lib:
+      正在搜索 C:\Program Files (x86)\Windows Kits\10\lib\10.0.26100.0\ucrt\x64\ucrtd.lib:
+      正在搜索 C:\Program Files (x86)\Windows Kits\10\lib\10.0.26100.0\um\x64\ws2_32.lib:
+      正在搜索 D:\VS\vs2022\VC\Tools\MSVC\14.44.35207\lib\x64\msvcprtd.lib:
+      正在搜索 C:\Program Files (x86)\Windows Kits\10\lib\10.0.26100.0\um\x64\kernel32.lib:
+      正在搜索 C:\Program Files (x86)\Windows Kits\10\lib\10.0.26100.0\um\x64\user32.lib:
+      正在搜索 C:\Program Files (x86)\Windows Kits\10\lib\10.0.26100.0\um\x64\gdi32.lib:
+      正在搜索 C:\Program Files (x86)\Windows Kits\10\lib\10.0.26100.0\um\x64\winspool.lib:
+      正在搜索 C:\Program Files (x86)\Windows Kits\10\lib\10.0.26100.0\um\x64\comdlg32.lib:
+      正在搜索 C:\Program Files (x86)\Windows Kits\10\lib\10.0.26100.0\um\x64\advapi32.lib:
+      正在搜索 C:\Program Files (x86)\Windows Kits\10\lib\10.0.26100.0\um\x64\shell32.lib:
+      正在搜索 C:\Program Files (x86)\Windows Kits\10\lib\10.0.26100.0\um\x64\ole32.lib:
+      正在搜索 C:\Program Files (x86)\Windows Kits\10\lib\10.0.26100.0\um\x64\oleaut32.lib:
+      正在搜索 C:\Program Files (x86)\Windows Kits\10\lib\10.0.26100.0\um\x64\uuid.lib:
+      正在搜索 C:\Program Files (x86)\Windows Kits\10\lib\10.0.26100.0\um\x64\odbc32.lib:
+      正在搜索 C:\Program Files (x86)\Windows Kits\10\lib\10.0.26100.0\um\x64\odbccp32.lib:
+      正在搜索 D:\VS\vs2022\VC\Tools\MSVC\14.44.35207\lib\x64\MSVCRTD.lib:
+      正在搜索 D:\VS\vs2022\VC\Tools\MSVC\14.44.35207\lib\x64\OLDNAMES.lib:
+      正在搜索 D:\VS\vs2022\VC\Tools\MSVC\14.44.35207\lib\x64\vcruntimed.lib:
+      正在搜索 C:\Program Files (x86)\Windows Kits\10\lib\10.0.26100.0\ucrt\x64\ucrtd.lib:
+      正在搜索 C:\Program Files (x86)\Windows Kits\10\lib\10.0.26100.0\um\x64\ws2_32.lib:
+      正在搜索 D:\VS\vs2022\VC\Tools\MSVC\14.44.35207\lib\x64\msvcprtd.lib:
+  已完成库搜索
+  正在搜索库
+      正在搜索 C:\Program Files (x86)\Windows Kits\10\lib\10.0.26100.0\um\x64\ws2_32.lib:
+      正在搜索 D:\VS\vs2022\VC\Tools\MSVC\14.44.35207\lib\x64\msvcprtd.lib:
+      正在搜索 C:\Program Files (x86)\Windows Kits\10\lib\10.0.26100.0\um\x64\kernel32.lib:
+      正在搜索 C:\Program Files (x86)\Windows Kits\10\lib\10.0.26100.0\um\x64\user32.lib:
+      正在搜索 C:\Program Files (x86)\Windows Kits\10\lib\10.0.26100.0\um\x64\gdi32.lib:
+      正在搜索 C:\Program Files (x86)\Windows Kits\10\lib\10.0.26100.0\um\x64\winspool.lib:
+      正在搜索 C:\Program Files (x86)\Windows Kits\10\lib\10.0.26100.0\um\x64\comdlg32.lib:
+      正在搜索 C:\Program Files (x86)\Windows Kits\10\lib\10.0.26100.0\um\x64\advapi32.lib:
+      正在搜索 C:\Program Files (x86)\Windows Kits\10\lib\10.0.26100.0\um\x64\shell32.lib:
+      正在搜索 C:\Program Files (x86)\Windows Kits\10\lib\10.0.26100.0\um\x64\ole32.lib:
+      正在搜索 C:\Program Files (x86)\Windows Kits\10\lib\10.0.26100.0\um\x64\oleaut32.lib:
+      正在搜索 C:\Program Files (x86)\Windows Kits\10\lib\10.0.26100.0\um\x64\uuid.lib:
+      正在搜索 C:\Program Files (x86)\Windows Kits\10\lib\10.0.26100.0\um\x64\odbc32.lib:
+      正在搜索 C:\Program Files (x86)\Windows Kits\10\lib\10.0.26100.0\um\x64\odbccp32.lib:
+      正在搜索 D:\VS\vs2022\VC\Tools\MSVC\14.44.35207\lib\x64\MSVCRTD.lib:
+      正在搜索 D:\VS\vs2022\VC\Tools\MSVC\14.44.35207\lib\x64\OLDNAMES.lib:
+      正在搜索 D:\VS\vs2022\VC\Tools\MSVC\14.44.35207\lib\x64\vcruntimed.lib:
+      正在搜索 C:\Program Files (x86)\Windows Kits\10\lib\10.0.26100.0\ucrt\x64\ucrtd.lib:
+  已完成库搜索
+  正在搜索库
+      正在搜索 C:\Program Files (x86)\Windows Kits\10\lib\10.0.26100.0\um\x64\ws2_32.lib:
+      正在搜索 D:\VS\vs2022\VC\Tools\MSVC\14.44.35207\lib\x64\msvcprtd.lib:
+      正在搜索 C:\Program Files (x86)\Windows Kits\10\lib\10.0.26100.0\um\x64\kernel32.lib:
+      正在搜索 C:\Program Files (x86)\Windows Kits\10\lib\10.0.26100.0\um\x64\user32.lib:
+      正在搜索 C:\Program Files (x86)\Windows Kits\10\lib\10.0.26100.0\um\x64\gdi32.lib:
+      正在搜索 C:\Program Files (x86)\Windows Kits\10\lib\10.0.26100.0\um\x64\winspool.lib:
+      正在搜索 C:\Program Files (x86)\Windows Kits\10\lib\10.0.26100.0\um\x64\comdlg32.lib:
+      正在搜索 C:\Program Files (x86)\Windows Kits\10\lib\10.0.26100.0\um\x64\advapi32.lib:
+      正在搜索 C:\Program Files (x86)\Windows Kits\10\lib\10.0.26100.0\um\x64\shell32.lib:
+      正在搜索 C:\Program Files (x86)\Windows Kits\10\lib\10.0.26100.0\um\x64\ole32.lib:
+      正在搜索 C:\Program Files (x86)\Windows Kits\10\lib\10.0.26100.0\um\x64\oleaut32.lib:
+      正在搜索 C:\Program Files (x86)\Windows Kits\10\lib\10.0.26100.0\um\x64\uuid.lib:
+      正在搜索 C:\Program Files (x86)\Windows Kits\10\lib\10.0.26100.0\um\x64\odbc32.lib:
+      正在搜索 C:\Program Files (x86)\Windows Kits\10\lib\10.0.26100.0\um\x64\odbccp32.lib:
+      正在搜索 D:\VS\vs2022\VC\Tools\MSVC\14.44.35207\lib\x64\MSVCRTD.lib:
+      正在搜索 D:\VS\vs2022\VC\Tools\MSVC\14.44.35207\lib\x64\OLDNAMES.lib:
+      正在搜索 D:\VS\vs2022\VC\Tools\MSVC\14.44.35207\lib\x64\vcruntimed.lib:
+      正在搜索 C:\Program Files (x86)\Windows Kits\10\lib\10.0.26100.0\ucrt\x64\ucrtd.lib:
+  已完成库搜索
+  正在搜索库
+      正在搜索 C:\Program Files (x86)\Windows Kits\10\lib\10.0.26100.0\um\x64\ws2_32.lib:
+      正在搜索 D:\VS\vs2022\VC\Tools\MSVC\14.44.35207\lib\x64\msvcprtd.lib:
+      正在搜索 C:\Program Files (x86)\Windows Kits\10\lib\10.0.26100.0\um\x64\kernel32.lib:
+      正在搜索 C:\Program Files (x86)\Windows Kits\10\lib\10.0.26100.0\um\x64\user32.lib:
+      正在搜索 C:\Program Files (x86)\Windows Kits\10\lib\10.0.26100.0\um\x64\gdi32.lib:
+      正在搜索 C:\Program Files (x86)\Windows Kits\10\lib\10.0.26100.0\um\x64\winspool.lib:
+      正在搜索 C:\Program Files (x86)\Windows Kits\10\lib\10.0.26100.0\um\x64\comdlg32.lib:
+      正在搜索 C:\Program Files (x86)\Windows Kits\10\lib\10.0.26100.0\um\x64\advapi32.lib:
+      正在搜索 C:\Program Files (x86)\Windows Kits\10\lib\10.0.26100.0\um\x64\shell32.lib:
+      正在搜索 C:\Program Files (x86)\Windows Kits\10\lib\10.0.26100.0\um\x64\ole32.lib:
+      正在搜索 C:\Program Files (x86)\Windows Kits\10\lib\10.0.26100.0\um\x64\oleaut32.lib:
+      正在搜索 C:\Program Files (x86)\Windows Kits\10\lib\10.0.26100.0\um\x64\uuid.lib:
+      正在搜索 C:\Program Files (x86)\Windows Kits\10\lib\10.0.26100.0\um\x64\odbc32.lib:
+      正在搜索 C:\Program Files (x86)\Windows Kits\10\lib\10.0.26100.0\um\x64\odbccp32.lib:
+      正在搜索 D:\VS\vs2022\VC\Tools\MSVC\14.44.35207\lib\x64\MSVCRTD.lib:
+      正在搜索 D:\VS\vs2022\VC\Tools\MSVC\14.44.35207\lib\x64\OLDNAMES.lib:
+      正在搜索 D:\VS\vs2022\VC\Tools\MSVC\14.44.35207\lib\x64\vcruntimed.lib:
+      正在搜索 C:\Program Files (x86)\Windows Kits\10\lib\10.0.26100.0\ucrt\x64\ucrtd.lib:
+  已完成库搜索
+  正在搜索库
+      正在搜索 C:\Program Files (x86)\Windows Kits\10\lib\10.0.26100.0\um\x64\ws2_32.lib:
+      正在搜索 D:\VS\vs2022\VC\Tools\MSVC\14.44.35207\lib\x64\msvcprtd.lib:
+      正在搜索 C:\Program Files (x86)\Windows Kits\10\lib\10.0.26100.0\um\x64\kernel32.lib:
+      正在搜索 C:\Program Files (x86)\Windows Kits\10\lib\10.0.26100.0\um\x64\user32.lib:
+      正在搜索 C:\Program Files (x86)\Windows Kits\10\lib\10.0.26100.0\um\x64\gdi32.lib:
+      正在搜索 C:\Program Files (x86)\Windows Kits\10\lib\10.0.26100.0\um\x64\winspool.lib:
+      正在搜索 C:\Program Files (x86)\Windows Kits\10\lib\10.0.26100.0\um\x64\comdlg32.lib:
+      正在搜索 C:\Program Files (x86)\Windows Kits\10\lib\10.0.26100.0\um\x64\advapi32.lib:
+      正在搜索 C:\Program Files (x86)\Windows Kits\10\lib\10.0.26100.0\um\x64\shell32.lib:
+      正在搜索 C:\Program Files (x86)\Windows Kits\10\lib\10.0.26100.0\um\x64\ole32.lib:
+      正在搜索 C:\Program Files (x86)\Windows Kits\10\lib\10.0.26100.0\um\x64\oleaut32.lib:
+      正在搜索 C:\Program Files (x86)\Windows Kits\10\lib\10.0.26100.0\um\x64\uuid.lib:
+      正在搜索 C:\Program Files (x86)\Windows Kits\10\lib\10.0.26100.0\um\x64\odbc32.lib:
+      正在搜索 C:\Program Files (x86)\Windows Kits\10\lib\10.0.26100.0\um\x64\odbccp32.lib:
+      正在搜索 D:\VS\vs2022\VC\Tools\MSVC\14.44.35207\lib\x64\MSVCRTD.lib:
+      正在搜索 D:\VS\vs2022\VC\Tools\MSVC\14.44.35207\lib\x64\OLDNAMES.lib:
+      正在搜索 D:\VS\vs2022\VC\Tools\MSVC\14.44.35207\lib\x64\vcruntimed.lib:
+  已完成库搜索
+  ChatServer.vcxproj -> D:\network_labs\lab1\x64\Debug\ChatServer.exe

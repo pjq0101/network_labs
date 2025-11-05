@@ -1,0 +1,26 @@
+﻿  server.cpp
+D:\network_labs\lab1\server.cpp(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+D:\network_labs\lab1\chat_protocol.h(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+D:\network_labs\lab1\chat_protocol.h(28,5): error C2143: 语法错误: 缺少“}”(在“常数”的前面)
+D:\network_labs\lab1\chat_protocol.h(28,5): error C2059: 语法错误:“常数”
+D:\network_labs\lab1\chat_protocol.h(29,1): error C2143: 语法错误: 缺少“;”(在“}”的前面)
+D:\network_labs\lab1\chat_protocol.h(29,1): error C2059: 语法错误:“}”
+D:\network_labs\lab1\server.cpp(316,79): error C2001: 常量中有换行符
+D:\network_labs\lab1\server.cpp(384,64): error C2001: 常量中有换行符
+D:\network_labs\lab1\server.cpp(119,39): warning C4244: “=”: 从“SOCKET”转换到“int”，可能丢失数据
+D:\network_labs\lab1\server.cpp(134,47): error C2589: “常数”:“::”右边的非法标记
+D:\network_labs\lab1\server.cpp(134): error C2062: 意外的类型“unknown-type”
+D:\network_labs\lab1\server.cpp(317,21): error C2146: 语法错误: 缺少“;”(在标识符“client”的前面)
+D:\network_labs\lab1\server.cpp(364,65): error C2039: "setprecision": 不是 "std" 的成员
+D:\VS\1\VC\Tools\MSVC\14.29.30133\include\algorithm(40): message : 参见“std”的声明
+D:\network_labs\lab1\server.cpp(364,1): error C3861: “setprecision”: 找不到标识符
+D:\network_labs\lab1\server.cpp(385,5): error C2143: 语法错误: 缺少“;”(在“}”的前面)
+D:\network_labs\lab1\server.cpp(398,1): warning C4267: “参数”: 从“size_t”转换到“int”，可能丢失数据
+  chat_protocol.cpp
+D:\network_labs\lab1\chat_protocol.cpp(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+D:\network_labs\lab1\chat_protocol.h(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+D:\network_labs\lab1\chat_protocol.cpp(53,27): error C2589: “常数”:“::”右边的非法标记
+D:\network_labs\lab1\chat_protocol.cpp(53): error C2062: 意外的类型“unknown-type”
+D:\network_labs\lab1\chat_protocol.cpp(110,63): error C2589: “常数”:“::”右边的非法标记
+D:\network_labs\lab1\chat_protocol.cpp(110): error C2062: 意外的类型“unknown-type”
+  正在生成代码...

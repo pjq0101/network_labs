@@ -1,0 +1,12 @@
+﻿  client.cpp
+D:\network_labs\lab1\client.cpp(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+D:\network_labs\lab1\chat_protocol.h(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+  (编译源文件“client.cpp”)
+  
+D:\network_labs\lab1\client.cpp(299,77): warning C4267: “参数”: 从“size_t”转换到“int”，可能丢失数据
+  chat_protocol.cpp
+D:\network_labs\lab1\chat_protocol.cpp(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+D:\network_labs\lab1\chat_protocol.h(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+  (编译源文件“chat_protocol.cpp”)
+  
+LINK : fatal error LNK1104: 无法打开文件“msvcprt.lib”
